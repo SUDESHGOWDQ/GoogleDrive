@@ -1,0 +1,27 @@
+{
+  "name": "mini-drive",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev:client": "vite",
+    "dev:server": "json-server --watch db.json --port 5000 --routes routes.json",
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "nanoid": "^5.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "concurrently": "^8.2.2",
+    "json-server": "^0.17.4",
+    "prettier": "^3.2.5",
+    "vite": "^5.0.0"
+  }
+}
